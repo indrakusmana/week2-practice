@@ -1,1 +1,1 @@
-﻿# Week 2 Practice
+﻿Name: Muhamad Indra Kusmana, Project Manager at PT Akhdani Reka Solusi
